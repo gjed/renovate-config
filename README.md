@@ -18,6 +18,7 @@ Renovate runs hourly from a GitHub Actions workflow (`.github/workflows/renovate
 | `labels.json`              | PR labels: `dependencies`, `renovate`                         |
 | `releaseAge.json`          | Hold npm updates for 1 day (pnpm's `minimumReleaseAge`)       |
 | `semanticCommits.json`     | Enforce semantic commit messages                              |
+| `semanticRelease.json`     | Group semantic-release and its plugins into one PR            |
 | `vulnerabilityAlerts.json` | Immediate alerts for CVEs, no automerge                       |
 | `renovate.json`            | Self-referential config for this repo                         |
 
