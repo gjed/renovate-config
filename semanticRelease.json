@@ -1,0 +1,17 @@
+{
+  "$schema": "https://docs.renovatebot.com/renovate-schema.json",
+  "description": "Group semantic-release and its plugins into a single PR",
+  "packageRules": [
+    {
+      "description": "semantic-release, its official @semantic-release/* plugins and third-party semantic-release plugins move together, so one PR keeps the versions compatible",
+      "matchDatasources": ["npm"],
+      "matchPackageNames": [
+        "semantic-release",
+        "@semantic-release/**",
+        "semantic-release-*",
+        "@*/semantic-release-*"
+      ],
+      "groupName": "semantic-release"
+    }
+  ]
+}
