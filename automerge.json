@@ -1,6 +1,7 @@
 {
   "$schema": "https://docs.renovatebot.com/renovate-schema.json",
   "description": "Auto-merge minor and patch updates for all dependencies",
+  "platformAutomerge": true,
   "packageRules": [
     {
       "description": "Auto-merge minor and patch updates for all dependencies",
